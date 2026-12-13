@@ -2,82 +2,71 @@
 
 ![Rodrigo Ghirelli de Queiroz Picture](img/rodrigogq-picture-s.jpg)
 
-**Cluster Technical Lead | Data Platform Architect | DevOps & AI Infrastructure Expert**  
+**Data Platform Architecture & Engineering | Petabyte-Scale Data Platforms for AI**
+
 - Heilbronn, Germany
-- EU Citizen
-- Open to relocation/hybrid work
+- Brazilian, Italian and German citizen
 - [LinkedIn](https://www.linkedin.com/in/rodrigogq/)
 
-## 👔 Professional Summary
-Experienced technical leader in data and DevOps engineering, with a background in large-scale software development, cloud infrastructure, and data platforms for AI/ML use cases. Over the past several years, evolved from DevOps Engineer to Cluster Technical Lead, overseeing the development of data management platforms for data governance. Known for bridging software architecture with team coordination, and aligning development efforts with long-term data strategy.
+## Professional Summary
 
-<!--
-## 🎯 Career Objective
+Data platform architecture and engineering leader at Bosch in Germany, working on governed data platforms for AI/ML development and validation at petabyte scale. Defined the strategy for using more than 100 PB of engineering data with access controls, audit logging and traceability back to the source. Coordinated data management and governance architecture across 10+ global teams and approximately 35 engineers.
 
-To continue contributing as a technical leader in data engineering and AI-enabling platforms, combining  architectural clarity with team-oriented execution. Open to hybrid roles in international environments, with a focus on long-term technical growth.
--->
+## Professional Experience
 
-## 💼 Professional Experience
+### Robert Bosch GmbH — Abstatt, Germany | 2018 – Present
 
-### 🔷 Robert Bosch GmbH – *Cluster Technical Lead, Data Management Engineering*  
-**Abstatt, Germany | 2018 – Present**
+**Technical Coordinator, ADAS Data Platform — Truck Bring-up** | Mar 2026 – Present  
+**Cluster Technical Lead** | May 2025 – Mar 2026  
+**Technical Team Lead** | Jul 2022 – Aug 2025  
+**Data Tools and DevOps Developer** | Jul 2018 – Aug 2025
 
-**2025–Present – Cluster Technical Lead**
-- Leading internal development of Data Management tools for Data Governance.
-- Aligning architecture, processes, and team goals for scalable AI-ready platforms.
-- Technologies: Databricks, Delta Lake, Airflow, Azure Data Factory, Argo Workflows, Python.
+- Data platform strategy and governance for AI/ML development and validation at 100+ PB scale.
+- Hybrid Azure, Databricks, Kubernetes and Airflow platform integration for engineering programs.
+- CI/CD pipelines and microservice APIs for autonomous-driving engineering teams.
+- Trained teams in China and Japan on shared DevOps and data platform practices.
 
-**2020–2024 – Technical Lead – Data Platform as a Service**
-- Designed and led cloud-native platform development for ML data enablement.
-- Built full infrastructure on Azure using Terraform, Docker, Kubernetes.
-- Ensured compliance with best practices in data governance and cloud security.
+### Technology & Strategy GmbH — Software Engineering Consultant, Abstatt, Germany | Sep 2017 – Jun 2018
 
-**2019 – DevOps Architect – Automated Emergency Braking Task Force**
-- Developed CI/CD pipeline for automated testing of safety-critical software using multi-terabyte datasets.
-- Architected solution for continuous build validation with high data throughput.
+- Automated builds and tests for embedded software at Bosch Engineering.
+- Built a reusable validation tool linking software requirements to test results.
 
-**2018 – DevOps Specialist**
-- Implemented infrastructure as code and build automation for embedded software teams.
-- Stack: Jenkins, Groovy, Ansible, Docker, Git, Python.
+### Gera Unique Sales Tech — Development Team Manager / Head of Innovation, São Paulo, Brazil | Jan 2010 – Aug 2017
 
-### 🔷 C&L Software (Gera Group) – *Software Development Manager*  
-**Campinas, Brazil | 2011 – 2017**
-- Led innovation team modernizing legacy sales and logistics platform (API-first architecture, mobile apps, responsive UI).
-- Specialized in digital platforms for direct selling and field sales (MLM/party plan model).
-- Technologies: C#.NET/Core, JavaScript, AngularJS, SQL Server, MongoDB, Docker.
+- Built and scaled a real-time billing system with automatic failure recovery and a full audit trail.
+- Introduced REST APIs and an Angular front end supporting the company's first mobile applications.
+- Led two development teams totaling 12 engineers.
 
-### 🔷 Venturus – *Embedded Software Engineer (Sony Ericsson project)*  
-**Campinas, Brazil | 2009 – 2011**
-- Developed hardware emulation tools using QEMU for Sony Ericsson mobile platforms.
-- Stack: C, C++, qemu, Linux, wxWidgets, DirectX modules.
+### Venturus R&D — Senior Developer & Team Leader, Campinas, Brazil | Aug 2008 – Oct 2009
 
-### 🔷 LG Electronics – *Embedded OS Developer*  
-**São Paulo, Brazil | 2008**
-- Contributed to the development of operating systems for 3G mobile phones.
-- Participated in a collaboration trip to South Korea.
+- Developed C++ hardware drivers and emulation modules for Sony Ericsson devices.
+- Contributed to a QEMU-based emulator used in production debugging.
 
-### 🔷 EDS (Electronic Data Systems) – *Software Developer*  
-**São Bernardo do Campo, Brazil | 2006 – 2008**
-- Worked in multinational teams with US-based staff.
-- Migrated legacy C++ systems to C#.NET for enterprise applications.
+### LG Electronics — Embedded Software Engineer, São Paulo, Brazil and Seoul, South Korea | Mar 2008 – Aug 2008
 
-## 🎓 Education
-**Bachelor of Science in Electronic Engineering**  
-2001–2005 | Escola de Engenharia Mauá – São Paulo, Brazil 
+- Developed and localized mobile operating-system features for South American markets.
+- Received two performance awards.
 
-**Technical Programming Certificate**  
-1999–2000 | Colégio Singular – Santo André - SP, Brazil
+### Electronic Data Systems — Software Systems Analyst, São Bernardo do Campo, Brazil | Mar 2006 – Mar 2008
 
-## 🛠️ Skills & Technologies
-- **Programming**: Python, C/C++, C#.NET/Core, JavaScript, TypeScript, AngularJS, SQL, MongoDB  
-- **Cloud & Infra**: Azure, Docker, Kubernetes, Terraform, Git, Jenkins, Argo, Airflow  
-- **Data**: Databricks, Delta Lake, Data Catalogs, Data Governance, Pipelines  
-- **Architecture**: System Design, API Design, Security, Concurrency, Parallelism  
-- **Tools**: Ansible, QEMU, wxWidgets, MS SQL Server (Certified: SQL Server 2012), Oracle
+- Developed enterprise web applications using C#, ASP.NET and SQL Server.
 
-## 🌍 Languages
-- **Portuguese** – Native  
-- **English** – Fluent  
-- **Spanish** – Fluent  
-- **German** – B1 (certified)  
-- **Chinese** – Beginner (HSK1 completed, HSK2 in progress)
+## Education
+
+**Electronic Engineering, five-year degree** — Instituto Mauá de Tecnologia, São Paulo, Brazil, 2001–2005
+
+## Skills & Technologies
+
+- **Data platforms**: Databricks, Spark, Delta Lake, Azure Data Lake, Kafka, Airflow
+- **Cloud & platform**: Azure, Kubernetes, Docker, Terraform, Ansible, Jenkins, Azure DevOps
+- **Programming**: Python, SQL, C#, C/C++, REST APIs
+- **Governance**: access controls, audit logging, lineage, Purview, OpenMetadata, OpenLineage
+
+## Languages
+
+- **Portuguese** – Native
+- **English** – Fluent
+- **Spanish** – Fluent
+- **German** – B1
+- **Mandarin** – HSK 1 completed, studying HSK 2
+- **Japanese** – Basic travel proficiency
