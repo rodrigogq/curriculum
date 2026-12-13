@@ -5,7 +5,6 @@
 **Data Platform Architecture & Engineering | Petabyte-Scale Data Platforms for AI**
 
 - Heilbronn, Germany
-- Brazilian, Italian and German citizen
 - [LinkedIn](https://www.linkedin.com/in/rodrigogq/)
 
 ## Professional Summary
